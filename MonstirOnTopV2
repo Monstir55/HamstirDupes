@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Monstir55/HamstirOnBottomy/refs/heads/main/MonstirOnTop"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MoziIOnTop/hmmm/refs/heads/main/Visual1"))()
